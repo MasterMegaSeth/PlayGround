@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090d14" />
+  <title>Starfall Protocol — Tactics Division</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Starfall Protocol home"><span class="brand-mark"><i></i><i></i><i></i></span><span>STARFALL <b>PROTOCOL</b></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="battle"><span class="nav-icon">✦</span> OPERATIONS</button>
+        <button class="nav-link" data-page="roster"><span class="nav-icon">◈</span> ROSTER <span class="nav-count" id="roster-count">06</span></button>
+        <button class="nav-link" data-page="intel"><span class="nav-icon">⌁</span> INTEL</button>
+      </nav>
+      <div class="commander"><div class="commander-meta"><span>COMMANDER</span><b>LEVEL <span id="commander-level">08</span></b></div><div class="commander-avatar">C</div><div class="level-progress"><i></i></div></div>
+      <div class="resources"><div class="resource"><span class="resource-icon credits">◈</span><b id="credits">12,480</b><button aria-label="Get credits">+</button></div><div class="resource"><span class="resource-icon energy">ϟ</span><b id="energy">42</b><span class="resource-cap">/ 80</span><button aria-label="Get energy">+</button></div></div>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </header>
+    <main id="main-content"></main>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true"></section></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
